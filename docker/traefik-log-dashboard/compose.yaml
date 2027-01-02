@@ -1,7 +1,7 @@
 services:
   agent:
     container_name: "${COMPOSE_PROJECT_NAME:?error}-agent"
-    image: "hhftechnology/traefik-log-dashboard-agent:3.1.1"
+    image: "hhftechnology/traefik-log-dashboard-agent:v4.2.0"
     restart: "unless-stopped"
     security_opt:
       - "no-new-privileges:true"
